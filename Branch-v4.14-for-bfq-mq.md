@@ -36,6 +36,7 @@ For example, with bfq-mq currently based against 4.18, the commit "Add
 BFQ-v8r12" has the hash: cd1937d53341
 
 So, the command line to have, e.g., all commits, would be
+
 git cherry-pick 40f7c2275556~..<hash_of_head_commit_in_bfq-mq> -X theirs
 
 In particular, by using the option "-X theirs" you'll get a branch
