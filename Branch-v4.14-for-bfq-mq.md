@@ -29,8 +29,8 @@ INSTRUCTIONS TO ADD BFQ-MQ COMMITS TO THIS TREE
 git cherry-pick <first_commit-hash>~..<last_commit-hash> -X theirs
 
 where:
-<parent-hash> is the hash, in the branch bfq-mq, of the commit: "Add BFQ-v8r12"
-<last_commit-hash> is the hash, in the branch bfq-mq, of the last bfq-mq that you want to pick
+- <first_commit-hash> is the hash, in the branch bfq-mq, of the commit: "Add BFQ-v8r12"
+- <last_commit-hash> is the hash, in the branch bfq-mq, of the last bfq-mq that you want to pick
 
 For example, with bfq-mq currently based against 4.18, the commit "Add
 BFQ-v8r12" has the hash: cd1937d53341
