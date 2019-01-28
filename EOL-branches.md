@@ -1,0 +1,3 @@
+Unfortunately I cannot maintain too many branches in parallel. So, every now and then, I'll declare some branch, for some kernel version, as End Of Life (EOL). I'll flag these branches with am -EOL suffix.
+
+If you still need to use the development version of BFQ for the kernel version covered by an EOL branch, then have a look at more recent, or still active branches, and try to pick the commits that are missing in the EOL branch. If you don't make it, contact me and I'll see if I can help you.
