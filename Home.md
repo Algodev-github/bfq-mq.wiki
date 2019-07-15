@@ -1,1 +1,3 @@
-Welcome to the bfq-mq wiki!
+This repository contains the development version of bfq.
+
+The production version of bfq is available in Linux since 4.12, only for the new blk-mq version of the block layer. In this respect, up to kernels 4.19.X, both the legacy and blk-mq versions of the block layer were available. And we made bfq for both versions of the block layer. So, to try to reduce confusion, in this repo we put this in the branches based on kernels up to 4.19:
