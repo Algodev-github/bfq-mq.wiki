@@ -1,4 +1,4 @@
-This repository contains the development version of BFQ I/O scheduler.
+This repository contains the development version of the BFQ I/O scheduler.
 
 The production version of BFQ is available in Linux since 4.12, only for the new blk-mq version of the block layer.
 
